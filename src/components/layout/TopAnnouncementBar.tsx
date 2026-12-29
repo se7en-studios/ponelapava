@@ -105,7 +105,7 @@ export default function TopAnnouncementBar() {
       onMouseLeave={() => setIsHovered(false)}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="focus-ring-gold paper-leaf relative z-50 text-pava-paper border-b-2 border-pava-ink/40 px-2 py-1 text-xs font-medium sm:px-3 sm:py-1.5 select-none transition-colors"
+      className="focus-ring-gold paper-leaf relative z-50 text-pava-paper border-b-2 border-pava-ink/40 px-2 py-1 text-xs font-medium sm:px-3 sm:py-1.5 max-lg:py-0 select-none transition-colors"
       role="region"
       aria-label="Anuncios destacados"
     >
@@ -128,7 +128,7 @@ export default function TopAnnouncementBar() {
         <div className="flex-1 flex items-center justify-center min-w-0 overflow-hidden">
           <Link
             href={current.link || "/catalogo"}
-            className="focus-ring-inset group flex items-center justify-center gap-2 text-center transition-all duration-300 max-w-full hover:opacity-95"
+            className="focus-ring-inset group flex max-lg:min-h-11 items-center justify-center gap-2 text-center transition-all duration-300 max-w-full hover:opacity-95"
           >
             <span className="hidden sm:flex items-center justify-center w-5 h-5 rounded-full bg-pava-paper/15 text-pava-gold shrink-0 transition-transform duration-200 group-hover:scale-110">
               <Icon size={12} />

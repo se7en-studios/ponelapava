@@ -66,11 +66,11 @@ export default async function Footer() {
             <h3 className="font-display mb-4 text-2xl uppercase leading-none text-pava-gold">
               Navegación
             </h3>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-3 max-lg:gap-0">
               <li>
                 <Link
                   href="/catalogo"
-                  className="inline-block text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
+                  className="inline-block max-lg:flex max-lg:min-h-11 max-lg:items-center text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
                 >
                   Catálogo Completo
                 </Link>
@@ -79,7 +79,7 @@ export default async function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
-                    className="inline-block text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
+                    className="inline-block max-lg:flex max-lg:min-h-11 max-lg:items-center text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
                   >
                     {label}
                   </Link>
@@ -93,12 +93,12 @@ export default async function Footer() {
             <h3 className="font-display mb-4 text-2xl uppercase leading-none text-pava-gold">
               Categorías
             </h3>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col gap-3 max-lg:gap-0">
               {categories.map(({ href, label }) => (
                 <li key={href}>
                   <Link
                     href={href}
-                    className="inline-block text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
+                    className="inline-block max-lg:flex max-lg:min-h-11 max-lg:items-center text-[15px] text-pava-paper/75 transition-all duration-200 hover:translate-x-1 hover:-rotate-1 hover:text-pava-paper"
                   >
                     {label}
                   </Link>
@@ -187,12 +187,12 @@ export default async function Footer() {
       {/* Bottom bar */}
       <div className="relative border-t-2 border-dashed border-pava-paper/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-          <div className="flex flex-col items-start justify-between gap-3 md:flex-row md:items-center md:gap-4">
+          <div className="flex flex-col items-start justify-between gap-3 max-lg:gap-0 md:flex-row md:items-center md:gap-4">
             <p className="text-xs text-pava-paper/65">
               © {currentYear} Poné La Pava. Todos los derechos reservados.
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-pava-paper/65">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 max-lg:gap-y-0 text-xs text-pava-paper/65">
               <span>Hecho con mate 🧉 en Río Negro, Argentina</span>
               <span className="text-pava-paper/30 hidden sm:inline">•</span>
               <div className="inline-flex items-center gap-1.5 text-pava-paper/75">
@@ -201,7 +201,7 @@ export default async function Footer() {
                   href="https://se7enstudio.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 font-medium text-pava-paper hover:text-white transition-all duration-200 group"
+                  className="inline-flex max-lg:min-h-11 items-center gap-1.5 font-medium text-pava-paper hover:text-white transition-all duration-200 group"
                   aria-label="SE7EN Studio (abre en otra pestaña)"
                 >
                   <Image
@@ -217,7 +217,7 @@ export default async function Footer() {
 
             <Link
               href="/login"
-              className="inline-flex items-center gap-1.5 text-xs text-pava-paper/45 transition-colors duration-200 hover:text-pava-paper/80"
+              className="inline-flex max-lg:min-h-11 items-center gap-1.5 text-xs text-pava-paper/45 transition-colors duration-200 hover:text-pava-paper/80"
             >
               <LogIn size={12} />
               Acceso

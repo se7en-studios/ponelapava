@@ -56,7 +56,7 @@ export default function AddToCartButton({
     return (
       <button
         onClick={handleAdd}
-        className={`flex h-10 w-10 items-center justify-center rounded-[6px] border-2 border-pava-ink shadow-[2px_2px_0_#1f3a2b] transition-colors active:translate-x-px active:translate-y-px active:shadow-none ${
+        className={`tap-44 flex h-10 w-10 items-center justify-center rounded-[6px] border-2 border-pava-ink shadow-[2px_2px_0_#1f3a2b] transition-colors active:translate-x-px active:translate-y-px active:shadow-none ${
           added
             ? "bg-pava-leaf text-pava-paper"
             : "bg-pava-gold text-pava-ink"

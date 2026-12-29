@@ -216,7 +216,7 @@ export default function Navbar() {
               <button
                 onClick={() => setIsSearchOpen(true)}
                 className={cn(
-                  "flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200 lg:hidden",
+                  "tap-44 flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200 lg:hidden",
                   isScrolled
                     ? "text-pava-brown/75 hover:text-pava-green hover:bg-pava-brown/5"
                     : "text-pava-cream/90 hover:text-white hover:bg-white/10",
@@ -230,7 +230,7 @@ export default function Navbar() {
               <button
                 onClick={toggleFavoritesDrawer}
                 className={cn(
-                  "relative flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200",
+                  "tap-44 flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200",
                   isScrolled
                     ? "text-pava-brown/75 hover:text-pava-terracotta hover:bg-pava-brown/5"
                     : "text-pava-cream/90 hover:text-white hover:bg-white/10",
@@ -258,7 +258,7 @@ export default function Navbar() {
               <button
                 onClick={toggleDrawer}
                 className={cn(
-                  "relative flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200",
+                  "tap-44 flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200",
                   isScrolled
                     ? "text-pava-brown/75 hover:text-pava-green hover:bg-pava-brown/5"
                     : "text-pava-cream/90 hover:text-white hover:bg-white/10",
@@ -293,7 +293,7 @@ export default function Navbar() {
               <button
                 onClick={() => setIsMobileOpen(!isMobileOpen)}
                 className={cn(
-                  "flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200 lg:hidden",
+                  "tap-44 flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-200 lg:hidden",
                   isScrolled
                     ? "text-pava-brown/80 hover:text-pava-green hover:bg-pava-brown/5"
                     : "text-pava-cream/90 hover:text-white hover:bg-white/10",
@@ -350,7 +350,7 @@ export default function Navbar() {
                 setIsMobileOpen(false);
                 setIsSearchOpen(true);
               }}
-              className="w-full flex items-center justify-between px-3.5 py-2.5 rounded-control bg-pava-cream-dark border border-pava-brown/10 text-pava-brown/70 text-xs font-medium hover:text-pava-green transition-all"
+              className="w-full min-h-11 flex items-center justify-between px-3.5 py-2.5 rounded-control bg-pava-cream-dark border border-pava-brown/10 text-pava-brown/70 text-xs font-medium hover:text-pava-green transition-all"
             >
               <span className="flex items-center gap-2">
                 <Search size={15} className="text-pava-green" />
@@ -372,7 +372,7 @@ export default function Navbar() {
                 key={label}
                 href={href}
                 onClick={() => setIsMobileOpen(false)}
-                className="flex items-center justify-between px-3 py-2.5 rounded-control text-sm font-semibold text-pava-brown hover:bg-pava-green/10 hover:text-pava-green transition-all"
+                className="flex min-h-11 items-center justify-between px-3 py-2.5 rounded-control text-sm font-semibold text-pava-brown hover:bg-pava-green/10 hover:text-pava-green transition-all"
               >
                 <span>{label}</span>
                 {badge ? (
@@ -394,7 +394,7 @@ export default function Navbar() {
                   key={label}
                   href={href}
                   onClick={() => setIsMobileOpen(false)}
-                  className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-pava-brown-mid/80 hover:text-pava-green transition-colors"
+                  className="flex min-h-11 items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-pava-brown-mid/80 hover:text-pava-green transition-colors"
                 >
                   <span>{label}</span>
                   <span className="text-pava-brown/30 text-xs">→</span>
@@ -408,7 +408,7 @@ export default function Navbar() {
             <Link
               href="/catalogo"
               onClick={() => setIsMobileOpen(false)}
-              className="flex w-full items-center justify-center gap-2 rounded-control bg-pava-green py-3 text-xs font-bold uppercase tracking-wider text-pava-cream shadow-sm hover:bg-pava-green-light transition-colors"
+              className="flex min-h-11 w-full items-center justify-center gap-2 rounded-control bg-pava-green py-3 text-xs font-bold uppercase tracking-wider text-pava-cream shadow-sm hover:bg-pava-green-light transition-colors"
             >
               <ShoppingBag size={15} />
               <span>Ver Catálogo Completo</span>
@@ -417,7 +417,7 @@ export default function Navbar() {
               href={whatsappChatUrl(settings.whatsappNumber)}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex w-full items-center justify-center gap-2 rounded-control border border-whatsapp/30 bg-whatsapp/10 py-2.5 text-xs font-bold text-whatsapp hover:bg-whatsapp hover:text-white transition-colors"
+              className="flex min-h-11 w-full items-center justify-center gap-2 rounded-control border border-whatsapp/30 bg-whatsapp/10 py-2.5 text-xs font-bold text-whatsapp hover:bg-whatsapp hover:text-white transition-colors"
             >
               Escribinos por WhatsApp
             </a>
