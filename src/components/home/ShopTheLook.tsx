@@ -71,7 +71,7 @@ export default function ShopTheLook({ products }: { products: Product[] }) {
                 aria-label={`Ver ${product.name}`}
                 aria-pressed={active}
                 style={{ left: `${x}%`, top: `${y}%` }}
-                className={`absolute flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-pava-ink shadow-[2px_2px_0_#1f3a2b] transition-all duration-200 ${
+                className={`absolute flex h-9 w-9 max-lg:h-11 max-lg:w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-pava-ink shadow-[2px_2px_0_#1f3a2b] transition-all duration-200 ${
                   active
                     ? "scale-110 bg-pava-leaf text-pava-paper"
                     : "lp-ping bg-pava-gold text-pava-ink hover:scale-110"
@@ -130,9 +130,9 @@ export default function ShopTheLook({ products }: { products: Product[] }) {
                   <div className="min-w-0 flex-1">
                     <Link
                       href={`/producto/${product.id}`}
-                      className="line-clamp-1 text-sm font-semibold text-pava-ink hover:text-pava-leaf"
+                      className="block text-sm font-semibold text-pava-ink hover:text-pava-leaf max-lg:flex max-lg:min-h-11 max-lg:items-center"
                     >
-                      {product.name}
+                      <span className="line-clamp-1">{product.name}</span>
                     </Link>
                     <span className="font-display block text-[19px] leading-tight text-pava-leaf-dark">
                       {isAvailable(product)

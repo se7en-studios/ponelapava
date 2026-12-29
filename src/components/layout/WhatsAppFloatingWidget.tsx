@@ -154,7 +154,7 @@ export default function WhatsAppFloatingWidget({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}
-              className="inline-flex items-center justify-center gap-2 w-full py-2 px-4 rounded-control bg-whatsapp hover:bg-[#20ba57] text-white text-xs font-bold shadow-md transition-transform active:scale-95"
+              className="inline-flex max-lg:min-h-11 items-center justify-center gap-2 w-full py-2 px-4 rounded-control bg-whatsapp hover:bg-[#20ba57] text-white text-xs font-bold shadow-md transition-transform active:scale-95"
             >
               <MessageCircle size={15} />
               Abrir chat directo

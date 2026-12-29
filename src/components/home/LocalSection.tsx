@@ -91,7 +91,7 @@ export default async function LocalSection({
                     href={mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-display absolute bottom-3 right-3 z-10 inline-flex items-center gap-1.5 rounded-[5px] bg-pava-paper px-3 py-2 text-[15px] uppercase leading-none text-pava-ink shadow-[2px_3px_0_#1f3a2b] transition-transform hover:-rotate-2"
+                    className="font-display absolute bottom-3 right-3 z-10 inline-flex max-lg:min-h-11 items-center gap-1.5 rounded-[5px] bg-pava-paper px-3 py-2 text-[15px] uppercase leading-none text-pava-ink shadow-[2px_3px_0_#1f3a2b] transition-transform hover:-rotate-2"
                   >
                     Ver en Google Maps <ExternalLink size={13} aria-hidden="true" />
                   </a>
@@ -180,7 +180,7 @@ export default async function LocalSection({
                     href={whatsappChatUrl(settings.whatsappNumber)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-display mt-1 block text-xl uppercase leading-tight transition-colors hover:text-pava-leaf"
+                    className="font-display mt-1 block max-lg:mt-0 max-lg:flex max-lg:min-h-11 max-lg:items-center text-xl uppercase leading-tight transition-colors hover:text-pava-leaf"
                   >
                     {settings.whatsappDisplay}
                   </a>

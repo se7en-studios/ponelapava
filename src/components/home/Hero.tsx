@@ -56,7 +56,7 @@ export default function Hero({
             <a
               href="#resenas"
               style={{ "--r": "-3deg", "--d": "80ms" } as CSSProperties}
-              className="sticker-in cutout font-script relative z-20 -mt-4 mb-5 inline-flex lg:mt-0 items-center gap-2 rounded-[4px] bg-pava-paper px-3 py-1.5 text-[15px] text-pava-ink"
+              className="sticker-in cutout font-script relative z-20 -mt-4 mb-5 inline-flex max-lg:mb-3 max-lg:min-h-11 lg:mt-0 items-center gap-2 rounded-[4px] bg-pava-paper px-3 py-1.5 text-[15px] text-pava-ink"
             >
               <span aria-hidden className="tracking-[0.08em] text-pava-gold">
                 ★★★★★

@@ -165,7 +165,7 @@ export default function ProductCard({
           </span>
         )}
 
-        <div className="absolute right-2.5 top-2.5 flex flex-col gap-2">
+        <div className="absolute right-2.5 top-2.5 flex flex-col gap-2 max-lg:gap-3">
           <button
             onClick={() => toggleFavorite(product.id)}
             aria-label={
@@ -174,7 +174,7 @@ export default function ProductCard({
                 : `Agregar ${product.name} a favoritos`
             }
             aria-pressed={favorite}
-            className={`flex h-8 w-8 items-center justify-center rounded-full border-2 border-pava-ink bg-pava-paper transition-opacity duration-200 ${
+            className={`tap-44 flex h-8 w-8 items-center justify-center rounded-full border-2 border-pava-ink bg-pava-paper transition-opacity duration-200 ${
               favorite
                 ? "text-pava-terracotta opacity-100"
                 : // Invisible no puede ser clickeable; con foco de teclado se muestra.
@@ -194,7 +194,7 @@ export default function ProductCard({
                 : `Comparar ${product.name}`
             }
             title={comparing ? "En comparador" : "Comparar producto"}
-            className={`flex h-8 w-8 items-center justify-center rounded-full transition-opacity duration-200 ${
+            className={`tap-44 flex h-8 w-8 items-center justify-center rounded-full transition-opacity duration-200 ${
               comparing
                 ? "border-2 border-pava-ink bg-pava-leaf text-pava-paper opacity-100"
                 : "border-2 border-pava-ink bg-pava-paper text-pava-ink opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto focus-visible:opacity-100 focus-visible:pointer-events-auto"
@@ -205,7 +205,7 @@ export default function ProductCard({
           <button
             onClick={() => setQuickViewOpen(true)}
             aria-label={`Vista rápida de ${product.name}`}
-            className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-pava-ink bg-pava-paper text-pava-ink opacity-0 pointer-events-none transition-opacity duration-200 group-hover:opacity-100 group-hover:pointer-events-auto focus-visible:opacity-100 focus-visible:pointer-events-auto"
+            className="tap-44 flex h-8 w-8 items-center justify-center rounded-full border-2 border-pava-ink bg-pava-paper text-pava-ink opacity-0 pointer-events-none transition-opacity duration-200 group-hover:opacity-100 group-hover:pointer-events-auto focus-visible:opacity-100 focus-visible:pointer-events-auto"
           >
             <Eye size={14} />
           </button>
@@ -219,7 +219,7 @@ export default function ProductCard({
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-display absolute inset-x-2.5 bottom-2.5 flex items-center justify-center gap-1.5 rounded-[6px] border-2 border-pava-ink bg-pava-paper px-3 py-1.5 text-[15px] uppercase tracking-[0.04em] text-pava-ink shadow-[2px_3px_0_#1f3a2b] transition-colors hover:bg-pava-gold"
+            className="font-display absolute inset-x-2.5 bottom-2.5 flex max-lg:min-h-11 items-center justify-center gap-1.5 rounded-[6px] border-2 border-pava-ink bg-pava-paper px-3 py-1.5 text-[15px] uppercase tracking-[0.04em] text-pava-ink shadow-[2px_3px_0_#1f3a2b] transition-colors hover:bg-pava-gold"
           >
             <Bell size={12} aria-hidden="true" />
             Avisame
@@ -246,9 +246,9 @@ export default function ProductCard({
         </span>
         <Link
           href={`/producto/${product.id}`}
-          className="line-clamp-2 text-[13px] font-semibold leading-snug text-pava-ink transition-colors hover:text-pava-leaf sm:text-[14px]"
+          className="text-[13px] font-semibold leading-snug text-pava-ink transition-colors hover:text-pava-leaf max-lg:flex max-lg:min-h-11 max-lg:items-center sm:text-[14px]"
         >
-          {product.name}
+          <span className="line-clamp-2">{product.name}</span>
         </Link>
         <span className="mt-0.5 flex flex-wrap items-baseline gap-x-2">
           <span className="font-display text-[22px] leading-none text-pava-ink sm:text-[24px]">
